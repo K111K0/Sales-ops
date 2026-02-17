@@ -1,0 +1,13 @@
+project_id: "ehbdfyrswygyofrqcpcl"
+account_tier: free
+
+functions:
+  - name: cs-cart-sync
+    esm_import: true
+
+  - name: cs_cart_admin_sync_invoke
+    esm_import: true
+  
+  - name: scheduled-cs-cart-sync
+    esm_import: true
+    cron: "* * * * *"  # Runs every minute as fallback when webhook events are unavailable.
